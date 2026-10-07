@@ -59,6 +59,6 @@ Capstone, in rough order of difficulty — each uses skills from multiple chapte
 1. Implement a stubbed GET endpoint with real filtering + pagination (Ch. 5).
 2. Replace a placeholder page with a real data-backed table (Ch. 5–6).
 3. Add an `auditor` role end to end and prove it with two logins (Ch. 4).
-4. Add operation command #18 with a meaningful dry-run report (Ch. 7).
+4. Add operation command #17 with a meaningful dry-run report (Ch. 7).
 5. Plan (with an agent, plan-only) the real `engine.ts` pipeline, then implement one stage
    with audit logging (Ch. 7–9).
